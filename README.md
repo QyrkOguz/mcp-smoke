@@ -18,7 +18,7 @@ $ mcp-smoke -- npx -y @modelcontextprotocol/server-everything
 1/1 server(s) passed
 ```
 
-Zero dependencies, Python 3.9+, and it speaks MCP over stdio itself without an SDK.
+Zero dependencies, Python 3.10+, and it speaks MCP over stdio itself without an SDK.
 
 ## What it checks
 
